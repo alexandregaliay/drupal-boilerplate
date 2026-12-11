@@ -7,7 +7,7 @@ dependencies:
     - field.field.node.news_list.body
     - node.type.news_list
   module:
-    - text
+    - text_with_summary
     - user
 id: node.news_list.teaser
 targetEntityType: node

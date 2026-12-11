@@ -7,7 +7,7 @@ dependencies:
     - node.type.news_list
   module:
     - path
-    - text
+    - text_with_summary
 id: node.news_list.default
 targetEntityType: node
 bundle: news_list

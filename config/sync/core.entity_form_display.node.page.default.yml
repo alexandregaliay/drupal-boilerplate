@@ -9,7 +9,7 @@ dependencies:
   module:
     - metatag
     - path
-    - text
+    - text_with_summary
 id: node.page.default
 targetEntityType: node
 bundle: page

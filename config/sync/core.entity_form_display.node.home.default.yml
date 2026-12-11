@@ -14,7 +14,7 @@ dependencies:
     - metatag
     - paragraphs
     - path
-    - text
+    - text_with_summary
 id: node.home.default
 targetEntityType: node
 bundle: home

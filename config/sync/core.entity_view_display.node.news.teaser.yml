@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.news.field_new
     - node.type.news
   module:
-    - text
+    - text_with_summary
     - user
 id: node.news.teaser
 targetEntityType: node
